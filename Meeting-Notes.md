@@ -1,5 +1,5 @@
 ### 7/18 - Kick Off Meeting
-Roles were assigned per the Roles & Responsibilities page. Initial action items were identified as follows:
+Roles were assigned per the [Roles & Responsibilities](https://github.com/OpenMaine/Campaign-Finance/wiki/Roles-&-Responsibilities) page. Initial action items were identified as follows:
 
 1. Compile survey to poll potential voters (Ryan)
  - Let’s use SurveyMonkey as the tool (since it’s free).
