@@ -1,4 +1,4 @@
-* [Home](home)
+[Home](home)
 
 Status & Tracking
 * [8/15 Discussion Items](8.15-Discussion-Items)
