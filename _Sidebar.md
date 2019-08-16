@@ -1,12 +1,12 @@
 [Home](home)
 
-Status & Tracking
+#### Status & Tracking
 * [8/15 Discussion Items](8.15-Discussion-Items)
 * [Meeting Notes](Meeting-Notes)
 
-Team
+#### Team
 * [Roles & responsibilities](Roles-&-Responsibilities)
 
-Processes
+#### Processes
 * [Data entry](Data-Entry-for-July-2019-semi-annual-campaign-finance-reports)
 
