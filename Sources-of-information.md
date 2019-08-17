@@ -1,3 +1,4 @@
+**What is the process in the City of Portland?**
 Information for Candidates on the Portland City pages:  
 https://www.portlandmaine.gov/1056/Information-for-Candidates  
 including the "Quick Links" at the side
@@ -5,6 +6,7 @@ including the "Quick Links" at the side
 ... we can not yet find the source of the paperwork that candidates filed on 7/15  
 (where did the forms come from?)
 
+**What data are we entering?**
 We have the completed forms for 7/15:
 1. From the Press Herald
 2. From Clare's cellphone
