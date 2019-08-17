@@ -10,5 +10,5 @@ including the "Quick Links" at the side
 We have the completed forms for 7/15:
 1. From the Press Herald
 2. From Clare's cellphone
-3. Spreadsheet from candidate Kate Snyder
+3. Spreadsheet from candidate Kate Snyder  
 All of these are on Google drive, here: https://drive.google.com/drive/folders/1pR0PK0nitCLqk8r_9i3OQo4bkeUuvGck
