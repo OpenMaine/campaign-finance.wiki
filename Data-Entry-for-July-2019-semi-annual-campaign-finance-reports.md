@@ -46,7 +46,7 @@ Note: we know that you are human and that there will be mistakes; please just do
 7. If this is a Portland resident, we have decided to capture voting precinct (and not individual addresses)  
    (leave blank for non-Portland residents)  
 Portland precincts can be looked up here:
-https://www1.maine.gov/portal/government/edemocracy/voter_lookup.php
+https://www1.maine.gov/portal/government/edemocracy/voter_lookup.php  
 (you will need to type in the address, but we're not saving this info)  
 There is a hard-to-read map here, if you're interested:
 http://portlandmaine.gov/DocumentCenter/View/4069/Voting-Districts-With-Side-Panels-36x42?bidId=
