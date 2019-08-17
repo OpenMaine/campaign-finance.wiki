@@ -8,7 +8,7 @@ including the "Quick Links" at the side
 
 **What data are we entering?**  
 We have the completed forms for 7/15:
-1. From the Press Herald
+1. From the Press Herald article, https://www.pressherald.com/2019/07/17/portland-mayoral-candidates-reveal-donors-expenses/
 2. From Clare's cellphone
 3. Spreadsheet from candidate Kate Snyder  
 
