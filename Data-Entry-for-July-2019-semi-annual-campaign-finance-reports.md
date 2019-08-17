@@ -9,7 +9,7 @@
 **Steps for volunteers**
 1. Claim a page that you will type in, by adding your name here:
 https://docs.google.com/spreadsheets/d/1zPeQbKAcjcUG8RYtJkgv_9hl2s4LGY6SzHj1oLv1R8k/edit#gid=0
-(okay to use a nickname or initials; maybe email Clare so that we can know who that secret code is)
+`<br>`(okay to use a nickname or initials; maybe email Clare so that we can know who that secret code is)
 
 2. Find the candidate PDF and the specific page in the PressHerald pdfs here:
 https://drive.google.com/drive/folders/1YZxqx-DC3a9V1pZ_TZvrR9iDC56pzoYH
