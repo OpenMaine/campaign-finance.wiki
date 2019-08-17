@@ -49,7 +49,7 @@ Portland precincts can be looked up here:
 https://www1.maine.gov/portal/government/edemocracy/voter_lookup.php  
 (you will need to type in the address, but we're not saving this info)  
 There is a hard-to-read map here, if you're interested:
-http://portlandmaine.gov/DocumentCenter/View/4069/Voting-Districts-With-Side-Panels-36x42?bidId=
+http://portlandmaine.gov/DocumentCenter/View/4069/Voting-Districts-With-Side-Panels-36x42?bidId=  
 There are five wards, each with 2 or 3 precincts  
   please enter this as 1-2, 3-2, 4-1, whatever (ward-precinct)
 
