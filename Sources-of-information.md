@@ -1,0 +1,11 @@
+Information for Candidates on the Portland City pages:  
+https://www.portlandmaine.gov/1056/Information-for-Candidates  
+including the "Quick Links" at the side
+
+... we can not yet find the source of the paperwork that candidates filed on 7/15  
+(where did the forms come from?)
+
+We have the completed forms for 7/15:
+1. From the Press Herald
+2. From Clare's cellphone
+3. Spreadsheet from candidate Kate Snyder
