@@ -51,6 +51,11 @@ http://portlandmaine.gov/DocumentCenter/View/4069/Voting-Districts-With-Side-Pan
 There are five wards, each with 2 or 3 precincts  
   please enter this as 1-2, 3-2, 4-1, whatever (ward-precinct)
 
+Dealing with unusual things:
+1. Note that there are several islands that are in Portland: https://en.wikipedia.org/wiki/Category:Islands_of_Portland,_Maine
+though there don't seem to be many. If you notice one of these islands, please also look up the ward-precinct info.
+2. You might run into a PO box; this would mean that we don't really know where the person lives. Please enter ?-?.
+
 
 **Again, please mail your sheet to Clare when done, congdon@gmail.com**
 
