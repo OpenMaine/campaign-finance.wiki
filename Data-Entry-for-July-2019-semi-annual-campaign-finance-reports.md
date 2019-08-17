@@ -1,5 +1,3 @@
-(draft; will finish up and distribute as I have time)
-
 **Goals for volunteer typists:**
 1. Type in information from scanned campaign contribution sheets
 2. We will capture specific information (e.g., not street addresses)
