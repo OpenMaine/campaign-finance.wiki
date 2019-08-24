@@ -12,6 +12,8 @@ https://docs.google.com/spreadsheets/d/1zPeQbKAcjcUG8RYtJkgv_9hl2s4LGY6SzHj1oLv1
 2. Find the candidate PDF and the specific page in the PressHerald pdfs here:
 https://drive.google.com/drive/folders/1YZxqx-DC3a9V1pZ_TZvrR9iDC56pzoYH
 
+(Note: there is an optical-character-recognition (OCR) file for Spencer Thibodeau, which might or might not help.)
+
 3. Type into a spreadsheet (google sheets, excel, libre office are all fine)
 See this example for the columns we are capturing
 https://docs.google.com/spreadsheets/d/1p9I7KhVX02lylNVDkTW8dDrOiiRFWGBmc8CuL_aSysU/edit#gid=0  
