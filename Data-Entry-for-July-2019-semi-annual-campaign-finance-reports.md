@@ -14,7 +14,9 @@ https://drive.google.com/drive/folders/1YZxqx-DC3a9V1pZ_TZvrR9iDC56pzoYH
 
 (Note: there is an optical-character-recognition (OCR) file for Spencer Thibodeau, which might or might not help.)
 
-3. Type into a spreadsheet (google sheets, excel, libre office are all fine)
+3. If a page is unreadable or missing, you might need to refer to the camera images, which are generally less useful. These are here: https://drive.google.com/drive/folders/17-nkSbhckJl9lxhJ4BCIs_i_yOzauIyM
+
+4. Type into a spreadsheet (google sheets, excel, libre office are all fine)
 See this example for the columns we are capturing
 https://docs.google.com/spreadsheets/d/1p9I7KhVX02lylNVDkTW8dDrOiiRFWGBmc8CuL_aSysU/edit#gid=0  
 (more details below)
