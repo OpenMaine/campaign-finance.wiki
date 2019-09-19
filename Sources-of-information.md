@@ -13,3 +13,6 @@ We have the completed forms for 7/15:
 3. Spreadsheet from candidate Kate Snyder  
 
 All of these are on Google drive, here: https://drive.google.com/drive/folders/1pR0PK0nitCLqk8r_9i3OQo4bkeUuvGck
+
+Recent-ish PPH article on the qualifying mayoral candidates and council seat candidates:
+https://www.pressherald.com/2019/08/28/four-candidates-qualify-to-run-for-mayor-in-portland-while-5-others-compete-for-open-council-seat/
