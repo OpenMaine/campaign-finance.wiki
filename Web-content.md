@@ -15,6 +15,6 @@ OpenMaine meets monthly at Portland Web Works at 5 Milk St in Portland. We are e
 
 ### About OpenMaine
 
-OpenMaine is a Code for America Brigade. We are a volunteer group who seeks to liberate access to civic information in Maine. Our members are developers, designers, data scientists, storytellers, citizen journalists and civically engaged residents of all abilities. We value accessible, open access to public information.
+OpenMaine is a Code for America Brigade. We are a volunteer group who seeks to improve civic services and improve access to civic information in Maine. Our members are developers, designers, data scientists, storytellers, citizen journalists and civically engaged residents of all abilities. We value accessible, open access to public information.
 
 
