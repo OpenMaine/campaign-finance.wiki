@@ -66,8 +66,8 @@ though there don't seem to be many. If you notice one of these islands, please a
 
 **Again, please mail your sheet to Clare when done, congdon@gmail.com**
 
-For Strimling, we have 30 pages of schedule A (donations), and 7 pages of schedule B (expeditures), but his pages are not 'dense'(~10 donors/page)
+For Strimling, we have 20 pages of schedule A (donations), but his pages are not 'dense'(~10 donors/page)
 
-For Thibodeau, we have 7 pages of schedule A and 3 pages of schedule B, but the pages are dense (~35 donors/page)
+For Thibodeau, we have 4 pages of schedule A, but the pages are dense (~45 donors/page)
 
 For Snyder, we have a spreadsheet, but will still need to lookup precincts
