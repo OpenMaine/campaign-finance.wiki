@@ -8,7 +8,7 @@
 * [Roles & responsibilities](Roles-&-Responsibilities)
 
 #### Processes
-* [Data entry process](Data-Entry-for-July-2019-semi-annual-campaign-finance-reports)
+* [July data entry process](Data-Entry-for-July-2019-semi-annual-campaign-finance-reports)
 * [Sources of information](Sources-of-information)
 * [Decisions made](Decisions-made)
 
