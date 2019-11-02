@@ -1,3 +1,6 @@
+## DATA ENTRY FOR SEPTEMBER IS DONE! THANK YOU FOR YOUR HELP!
+
+
 **These are the instructions for typing in September 2019 reports** (only links to sources are different)
 
 Data files for September 2019 are on the google drive here:
